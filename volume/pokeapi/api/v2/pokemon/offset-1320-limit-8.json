@@ -1,0 +1,39 @@
+{
+    "count": 1328,
+    "next": null,
+    "previous": "https://pokeapi.co/api/v2/pokemon?offset=1312&limit=8",
+    "results": [
+        {
+            "name": "floette-mega",
+            "url": "https://pokeapi.co/api/v2/pokemon/10296/"
+        },
+        {
+            "name": "malamar-mega",
+            "url": "https://pokeapi.co/api/v2/pokemon/10297/"
+        },
+        {
+            "name": "barbaracle-mega",
+            "url": "https://pokeapi.co/api/v2/pokemon/10298/"
+        },
+        {
+            "name": "dragalge-mega",
+            "url": "https://pokeapi.co/api/v2/pokemon/10299/"
+        },
+        {
+            "name": "hawlucha-mega",
+            "url": "https://pokeapi.co/api/v2/pokemon/10300/"
+        },
+        {
+            "name": "zygarde-mega",
+            "url": "https://pokeapi.co/api/v2/pokemon/10301/"
+        },
+        {
+            "name": "drampa-mega",
+            "url": "https://pokeapi.co/api/v2/pokemon/10302/"
+        },
+        {
+            "name": "falinks-mega",
+            "url": "https://pokeapi.co/api/v2/pokemon/10303/"
+        }
+    ]
+}

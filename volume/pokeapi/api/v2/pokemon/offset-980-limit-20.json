@@ -1,0 +1,87 @@
+{
+    "count": 1328,
+    "next": "https://pokeapi.co/api/v2/pokemon?offset=1000&limit=20",
+    "previous": "https://pokeapi.co/api/v2/pokemon?offset=960&limit=20",
+    "results": [
+        {
+            "name": "farigiraf",
+            "url": "https://pokeapi.co/api/v2/pokemon/981/"
+        },
+        {
+            "name": "dudunsparce-two-segment",
+            "url": "https://pokeapi.co/api/v2/pokemon/982/"
+        },
+        {
+            "name": "kingambit",
+            "url": "https://pokeapi.co/api/v2/pokemon/983/"
+        },
+        {
+            "name": "great-tusk",
+            "url": "https://pokeapi.co/api/v2/pokemon/984/"
+        },
+        {
+            "name": "scream-tail",
+            "url": "https://pokeapi.co/api/v2/pokemon/985/"
+        },
+        {
+            "name": "brute-bonnet",
+            "url": "https://pokeapi.co/api/v2/pokemon/986/"
+        },
+        {
+            "name": "flutter-mane",
+            "url": "https://pokeapi.co/api/v2/pokemon/987/"
+        },
+        {
+            "name": "slither-wing",
+            "url": "https://pokeapi.co/api/v2/pokemon/988/"
+        },
+        {
+            "name": "sandy-shocks",
+            "url": "https://pokeapi.co/api/v2/pokemon/989/"
+        },
+        {
+            "name": "iron-treads",
+            "url": "https://pokeapi.co/api/v2/pokemon/990/"
+        },
+        {
+            "name": "iron-bundle",
+            "url": "https://pokeapi.co/api/v2/pokemon/991/"
+        },
+        {
+            "name": "iron-hands",
+            "url": "https://pokeapi.co/api/v2/pokemon/992/"
+        },
+        {
+            "name": "iron-jugulis",
+            "url": "https://pokeapi.co/api/v2/pokemon/993/"
+        },
+        {
+            "name": "iron-moth",
+            "url": "https://pokeapi.co/api/v2/pokemon/994/"
+        },
+        {
+            "name": "iron-thorns",
+            "url": "https://pokeapi.co/api/v2/pokemon/995/"
+        },
+        {
+            "name": "frigibax",
+            "url": "https://pokeapi.co/api/v2/pokemon/996/"
+        },
+        {
+            "name": "arctibax",
+            "url": "https://pokeapi.co/api/v2/pokemon/997/"
+        },
+        {
+            "name": "baxcalibur",
+            "url": "https://pokeapi.co/api/v2/pokemon/998/"
+        },
+        {
+            "name": "gimmighoul",
+            "url": "https://pokeapi.co/api/v2/pokemon/999/"
+        },
+        {
+            "name": "gholdengo",
+            "url": "https://pokeapi.co/api/v2/pokemon/1000/"
+        }
+    ]
+}

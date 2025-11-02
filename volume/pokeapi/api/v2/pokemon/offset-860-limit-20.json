@@ -1,0 +1,87 @@
+{
+    "count": 1328,
+    "next": "https://pokeapi.co/api/v2/pokemon?offset=880&limit=20",
+    "previous": "https://pokeapi.co/api/v2/pokemon?offset=840&limit=20",
+    "results": [
+        {
+            "name": "grimmsnarl",
+            "url": "https://pokeapi.co/api/v2/pokemon/861/"
+        },
+        {
+            "name": "obstagoon",
+            "url": "https://pokeapi.co/api/v2/pokemon/862/"
+        },
+        {
+            "name": "perrserker",
+            "url": "https://pokeapi.co/api/v2/pokemon/863/"
+        },
+        {
+            "name": "cursola",
+            "url": "https://pokeapi.co/api/v2/pokemon/864/"
+        },
+        {
+            "name": "sirfetchd",
+            "url": "https://pokeapi.co/api/v2/pokemon/865/"
+        },
+        {
+            "name": "mr-rime",
+            "url": "https://pokeapi.co/api/v2/pokemon/866/"
+        },
+        {
+            "name": "runerigus",
+            "url": "https://pokeapi.co/api/v2/pokemon/867/"
+        },
+        {
+            "name": "milcery",
+            "url": "https://pokeapi.co/api/v2/pokemon/868/"
+        },
+        {
+            "name": "alcremie",
+            "url": "https://pokeapi.co/api/v2/pokemon/869/"
+        },
+        {
+            "name": "falinks",
+            "url": "https://pokeapi.co/api/v2/pokemon/870/"
+        },
+        {
+            "name": "pincurchin",
+            "url": "https://pokeapi.co/api/v2/pokemon/871/"
+        },
+        {
+            "name": "snom",
+            "url": "https://pokeapi.co/api/v2/pokemon/872/"
+        },
+        {
+            "name": "frosmoth",
+            "url": "https://pokeapi.co/api/v2/pokemon/873/"
+        },
+        {
+            "name": "stonjourner",
+            "url": "https://pokeapi.co/api/v2/pokemon/874/"
+        },
+        {
+            "name": "eiscue-ice",
+            "url": "https://pokeapi.co/api/v2/pokemon/875/"
+        },
+        {
+            "name": "indeedee-male",
+            "url": "https://pokeapi.co/api/v2/pokemon/876/"
+        },
+        {
+            "name": "morpeko-full-belly",
+            "url": "https://pokeapi.co/api/v2/pokemon/877/"
+        },
+        {
+            "name": "cufant",
+            "url": "https://pokeapi.co/api/v2/pokemon/878/"
+        },
+        {
+            "name": "copperajah",
+            "url": "https://pokeapi.co/api/v2/pokemon/879/"
+        },
+        {
+            "name": "dracozolt",
+            "url": "https://pokeapi.co/api/v2/pokemon/880/"
+        }
+    ]
+}

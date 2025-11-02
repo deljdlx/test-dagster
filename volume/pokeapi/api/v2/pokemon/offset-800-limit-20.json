@@ -1,0 +1,87 @@
+{
+    "count": 1328,
+    "next": "https://pokeapi.co/api/v2/pokemon?offset=820&limit=20",
+    "previous": "https://pokeapi.co/api/v2/pokemon?offset=780&limit=20",
+    "results": [
+        {
+            "name": "magearna",
+            "url": "https://pokeapi.co/api/v2/pokemon/801/"
+        },
+        {
+            "name": "marshadow",
+            "url": "https://pokeapi.co/api/v2/pokemon/802/"
+        },
+        {
+            "name": "poipole",
+            "url": "https://pokeapi.co/api/v2/pokemon/803/"
+        },
+        {
+            "name": "naganadel",
+            "url": "https://pokeapi.co/api/v2/pokemon/804/"
+        },
+        {
+            "name": "stakataka",
+            "url": "https://pokeapi.co/api/v2/pokemon/805/"
+        },
+        {
+            "name": "blacephalon",
+            "url": "https://pokeapi.co/api/v2/pokemon/806/"
+        },
+        {
+            "name": "zeraora",
+            "url": "https://pokeapi.co/api/v2/pokemon/807/"
+        },
+        {
+            "name": "meltan",
+            "url": "https://pokeapi.co/api/v2/pokemon/808/"
+        },
+        {
+            "name": "melmetal",
+            "url": "https://pokeapi.co/api/v2/pokemon/809/"
+        },
+        {
+            "name": "grookey",
+            "url": "https://pokeapi.co/api/v2/pokemon/810/"
+        },
+        {
+            "name": "thwackey",
+            "url": "https://pokeapi.co/api/v2/pokemon/811/"
+        },
+        {
+            "name": "rillaboom",
+            "url": "https://pokeapi.co/api/v2/pokemon/812/"
+        },
+        {
+            "name": "scorbunny",
+            "url": "https://pokeapi.co/api/v2/pokemon/813/"
+        },
+        {
+            "name": "raboot",
+            "url": "https://pokeapi.co/api/v2/pokemon/814/"
+        },
+        {
+            "name": "cinderace",
+            "url": "https://pokeapi.co/api/v2/pokemon/815/"
+        },
+        {
+            "name": "sobble",
+            "url": "https://pokeapi.co/api/v2/pokemon/816/"
+        },
+        {
+            "name": "drizzile",
+            "url": "https://pokeapi.co/api/v2/pokemon/817/"
+        },
+        {
+            "name": "inteleon",
+            "url": "https://pokeapi.co/api/v2/pokemon/818/"
+        },
+        {
+            "name": "skwovet",
+            "url": "https://pokeapi.co/api/v2/pokemon/819/"
+        },
+        {
+            "name": "greedent",
+            "url": "https://pokeapi.co/api/v2/pokemon/820/"
+        }
+    ]
+}

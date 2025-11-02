@@ -1,0 +1,87 @@
+{
+    "count": 1328,
+    "next": "https://pokeapi.co/api/v2/pokemon?offset=860&limit=20",
+    "previous": "https://pokeapi.co/api/v2/pokemon?offset=820&limit=20",
+    "results": [
+        {
+            "name": "flapple",
+            "url": "https://pokeapi.co/api/v2/pokemon/841/"
+        },
+        {
+            "name": "appletun",
+            "url": "https://pokeapi.co/api/v2/pokemon/842/"
+        },
+        {
+            "name": "silicobra",
+            "url": "https://pokeapi.co/api/v2/pokemon/843/"
+        },
+        {
+            "name": "sandaconda",
+            "url": "https://pokeapi.co/api/v2/pokemon/844/"
+        },
+        {
+            "name": "cramorant",
+            "url": "https://pokeapi.co/api/v2/pokemon/845/"
+        },
+        {
+            "name": "arrokuda",
+            "url": "https://pokeapi.co/api/v2/pokemon/846/"
+        },
+        {
+            "name": "barraskewda",
+            "url": "https://pokeapi.co/api/v2/pokemon/847/"
+        },
+        {
+            "name": "toxel",
+            "url": "https://pokeapi.co/api/v2/pokemon/848/"
+        },
+        {
+            "name": "toxtricity-amped",
+            "url": "https://pokeapi.co/api/v2/pokemon/849/"
+        },
+        {
+            "name": "sizzlipede",
+            "url": "https://pokeapi.co/api/v2/pokemon/850/"
+        },
+        {
+            "name": "centiskorch",
+            "url": "https://pokeapi.co/api/v2/pokemon/851/"
+        },
+        {
+            "name": "clobbopus",
+            "url": "https://pokeapi.co/api/v2/pokemon/852/"
+        },
+        {
+            "name": "grapploct",
+            "url": "https://pokeapi.co/api/v2/pokemon/853/"
+        },
+        {
+            "name": "sinistea",
+            "url": "https://pokeapi.co/api/v2/pokemon/854/"
+        },
+        {
+            "name": "polteageist",
+            "url": "https://pokeapi.co/api/v2/pokemon/855/"
+        },
+        {
+            "name": "hatenna",
+            "url": "https://pokeapi.co/api/v2/pokemon/856/"
+        },
+        {
+            "name": "hattrem",
+            "url": "https://pokeapi.co/api/v2/pokemon/857/"
+        },
+        {
+            "name": "hatterene",
+            "url": "https://pokeapi.co/api/v2/pokemon/858/"
+        },
+        {
+            "name": "impidimp",
+            "url": "https://pokeapi.co/api/v2/pokemon/859/"
+        },
+        {
+            "name": "morgrem",
+            "url": "https://pokeapi.co/api/v2/pokemon/860/"
+        }
+    ]
+}

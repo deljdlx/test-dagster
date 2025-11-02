@@ -1,0 +1,87 @@
+{
+    "count": 1328,
+    "next": "https://pokeapi.co/api/v2/pokemon?offset=1260&limit=20",
+    "previous": "https://pokeapi.co/api/v2/pokemon?offset=1220&limit=20",
+    "results": [
+        {
+            "name": "flapple-gmax",
+            "url": "https://pokeapi.co/api/v2/pokemon/10216/"
+        },
+        {
+            "name": "appletun-gmax",
+            "url": "https://pokeapi.co/api/v2/pokemon/10217/"
+        },
+        {
+            "name": "sandaconda-gmax",
+            "url": "https://pokeapi.co/api/v2/pokemon/10218/"
+        },
+        {
+            "name": "toxtricity-amped-gmax",
+            "url": "https://pokeapi.co/api/v2/pokemon/10219/"
+        },
+        {
+            "name": "centiskorch-gmax",
+            "url": "https://pokeapi.co/api/v2/pokemon/10220/"
+        },
+        {
+            "name": "hatterene-gmax",
+            "url": "https://pokeapi.co/api/v2/pokemon/10221/"
+        },
+        {
+            "name": "grimmsnarl-gmax",
+            "url": "https://pokeapi.co/api/v2/pokemon/10222/"
+        },
+        {
+            "name": "alcremie-gmax",
+            "url": "https://pokeapi.co/api/v2/pokemon/10223/"
+        },
+        {
+            "name": "copperajah-gmax",
+            "url": "https://pokeapi.co/api/v2/pokemon/10224/"
+        },
+        {
+            "name": "duraludon-gmax",
+            "url": "https://pokeapi.co/api/v2/pokemon/10225/"
+        },
+        {
+            "name": "urshifu-single-strike-gmax",
+            "url": "https://pokeapi.co/api/v2/pokemon/10226/"
+        },
+        {
+            "name": "urshifu-rapid-strike-gmax",
+            "url": "https://pokeapi.co/api/v2/pokemon/10227/"
+        },
+        {
+            "name": "toxtricity-low-key-gmax",
+            "url": "https://pokeapi.co/api/v2/pokemon/10228/"
+        },
+        {
+            "name": "growlithe-hisui",
+            "url": "https://pokeapi.co/api/v2/pokemon/10229/"
+        },
+        {
+            "name": "arcanine-hisui",
+            "url": "https://pokeapi.co/api/v2/pokemon/10230/"
+        },
+        {
+            "name": "voltorb-hisui",
+            "url": "https://pokeapi.co/api/v2/pokemon/10231/"
+        },
+        {
+            "name": "electrode-hisui",
+            "url": "https://pokeapi.co/api/v2/pokemon/10232/"
+        },
+        {
+            "name": "typhlosion-hisui",
+            "url": "https://pokeapi.co/api/v2/pokemon/10233/"
+        },
+        {
+            "name": "qwilfish-hisui",
+            "url": "https://pokeapi.co/api/v2/pokemon/10234/"
+        },
+        {
+            "name": "sneasel-hisui",
+            "url": "https://pokeapi.co/api/v2/pokemon/10235/"
+        }
+    ]
+}

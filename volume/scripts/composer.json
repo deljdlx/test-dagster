@@ -1,0 +1,17 @@
+{
+    "name": "deljdlx/pokeapi",
+    "autoload": {
+        "psr-4": {
+            "Pokeapi\\": "src/"
+        }
+    },
+    "authors": [
+        {
+            "name": "julien delsescaux",
+            "email": "jdelsescaux@stimdata.com"
+        }
+    ],
+    "require": {
+        "symfony/var-dumper": "^7.3"
+    }
+}

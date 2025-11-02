@@ -1,0 +1,87 @@
+{
+    "count": 1328,
+    "next": "https://pokeapi.co/api/v2/pokemon?offset=1200&limit=20",
+    "previous": "https://pokeapi.co/api/v2/pokemon?offset=1160&limit=20",
+    "results": [
+        {
+            "name": "necrozma-dawn",
+            "url": "https://pokeapi.co/api/v2/pokemon/10156/"
+        },
+        {
+            "name": "necrozma-ultra",
+            "url": "https://pokeapi.co/api/v2/pokemon/10157/"
+        },
+        {
+            "name": "pikachu-starter",
+            "url": "https://pokeapi.co/api/v2/pokemon/10158/"
+        },
+        {
+            "name": "eevee-starter",
+            "url": "https://pokeapi.co/api/v2/pokemon/10159/"
+        },
+        {
+            "name": "pikachu-world-cap",
+            "url": "https://pokeapi.co/api/v2/pokemon/10160/"
+        },
+        {
+            "name": "meowth-galar",
+            "url": "https://pokeapi.co/api/v2/pokemon/10161/"
+        },
+        {
+            "name": "ponyta-galar",
+            "url": "https://pokeapi.co/api/v2/pokemon/10162/"
+        },
+        {
+            "name": "rapidash-galar",
+            "url": "https://pokeapi.co/api/v2/pokemon/10163/"
+        },
+        {
+            "name": "slowpoke-galar",
+            "url": "https://pokeapi.co/api/v2/pokemon/10164/"
+        },
+        {
+            "name": "slowbro-galar",
+            "url": "https://pokeapi.co/api/v2/pokemon/10165/"
+        },
+        {
+            "name": "farfetchd-galar",
+            "url": "https://pokeapi.co/api/v2/pokemon/10166/"
+        },
+        {
+            "name": "weezing-galar",
+            "url": "https://pokeapi.co/api/v2/pokemon/10167/"
+        },
+        {
+            "name": "mr-mime-galar",
+            "url": "https://pokeapi.co/api/v2/pokemon/10168/"
+        },
+        {
+            "name": "articuno-galar",
+            "url": "https://pokeapi.co/api/v2/pokemon/10169/"
+        },
+        {
+            "name": "zapdos-galar",
+            "url": "https://pokeapi.co/api/v2/pokemon/10170/"
+        },
+        {
+            "name": "moltres-galar",
+            "url": "https://pokeapi.co/api/v2/pokemon/10171/"
+        },
+        {
+            "name": "slowking-galar",
+            "url": "https://pokeapi.co/api/v2/pokemon/10172/"
+        },
+        {
+            "name": "corsola-galar",
+            "url": "https://pokeapi.co/api/v2/pokemon/10173/"
+        },
+        {
+            "name": "zigzagoon-galar",
+            "url": "https://pokeapi.co/api/v2/pokemon/10174/"
+        },
+        {
+            "name": "linoone-galar",
+            "url": "https://pokeapi.co/api/v2/pokemon/10175/"
+        }
+    ]
+}

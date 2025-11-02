@@ -1,0 +1,87 @@
+{
+    "count": 1328,
+    "next": "https://pokeapi.co/api/v2/pokemon?offset=840&limit=20",
+    "previous": "https://pokeapi.co/api/v2/pokemon?offset=800&limit=20",
+    "results": [
+        {
+            "name": "rookidee",
+            "url": "https://pokeapi.co/api/v2/pokemon/821/"
+        },
+        {
+            "name": "corvisquire",
+            "url": "https://pokeapi.co/api/v2/pokemon/822/"
+        },
+        {
+            "name": "corviknight",
+            "url": "https://pokeapi.co/api/v2/pokemon/823/"
+        },
+        {
+            "name": "blipbug",
+            "url": "https://pokeapi.co/api/v2/pokemon/824/"
+        },
+        {
+            "name": "dottler",
+            "url": "https://pokeapi.co/api/v2/pokemon/825/"
+        },
+        {
+            "name": "orbeetle",
+            "url": "https://pokeapi.co/api/v2/pokemon/826/"
+        },
+        {
+            "name": "nickit",
+            "url": "https://pokeapi.co/api/v2/pokemon/827/"
+        },
+        {
+            "name": "thievul",
+            "url": "https://pokeapi.co/api/v2/pokemon/828/"
+        },
+        {
+            "name": "gossifleur",
+            "url": "https://pokeapi.co/api/v2/pokemon/829/"
+        },
+        {
+            "name": "eldegoss",
+            "url": "https://pokeapi.co/api/v2/pokemon/830/"
+        },
+        {
+            "name": "wooloo",
+            "url": "https://pokeapi.co/api/v2/pokemon/831/"
+        },
+        {
+            "name": "dubwool",
+            "url": "https://pokeapi.co/api/v2/pokemon/832/"
+        },
+        {
+            "name": "chewtle",
+            "url": "https://pokeapi.co/api/v2/pokemon/833/"
+        },
+        {
+            "name": "drednaw",
+            "url": "https://pokeapi.co/api/v2/pokemon/834/"
+        },
+        {
+            "name": "yamper",
+            "url": "https://pokeapi.co/api/v2/pokemon/835/"
+        },
+        {
+            "name": "boltund",
+            "url": "https://pokeapi.co/api/v2/pokemon/836/"
+        },
+        {
+            "name": "rolycoly",
+            "url": "https://pokeapi.co/api/v2/pokemon/837/"
+        },
+        {
+            "name": "carkol",
+            "url": "https://pokeapi.co/api/v2/pokemon/838/"
+        },
+        {
+            "name": "coalossal",
+            "url": "https://pokeapi.co/api/v2/pokemon/839/"
+        },
+        {
+            "name": "applin",
+            "url": "https://pokeapi.co/api/v2/pokemon/840/"
+        }
+    ]
+}

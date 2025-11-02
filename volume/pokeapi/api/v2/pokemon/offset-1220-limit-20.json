@@ -1,0 +1,87 @@
+{
+    "count": 1328,
+    "next": "https://pokeapi.co/api/v2/pokemon?offset=1240&limit=20",
+    "previous": "https://pokeapi.co/api/v2/pokemon?offset=1200&limit=20",
+    "results": [
+        {
+            "name": "charizard-gmax",
+            "url": "https://pokeapi.co/api/v2/pokemon/10196/"
+        },
+        {
+            "name": "blastoise-gmax",
+            "url": "https://pokeapi.co/api/v2/pokemon/10197/"
+        },
+        {
+            "name": "butterfree-gmax",
+            "url": "https://pokeapi.co/api/v2/pokemon/10198/"
+        },
+        {
+            "name": "pikachu-gmax",
+            "url": "https://pokeapi.co/api/v2/pokemon/10199/"
+        },
+        {
+            "name": "meowth-gmax",
+            "url": "https://pokeapi.co/api/v2/pokemon/10200/"
+        },
+        {
+            "name": "machamp-gmax",
+            "url": "https://pokeapi.co/api/v2/pokemon/10201/"
+        },
+        {
+            "name": "gengar-gmax",
+            "url": "https://pokeapi.co/api/v2/pokemon/10202/"
+        },
+        {
+            "name": "kingler-gmax",
+            "url": "https://pokeapi.co/api/v2/pokemon/10203/"
+        },
+        {
+            "name": "lapras-gmax",
+            "url": "https://pokeapi.co/api/v2/pokemon/10204/"
+        },
+        {
+            "name": "eevee-gmax",
+            "url": "https://pokeapi.co/api/v2/pokemon/10205/"
+        },
+        {
+            "name": "snorlax-gmax",
+            "url": "https://pokeapi.co/api/v2/pokemon/10206/"
+        },
+        {
+            "name": "garbodor-gmax",
+            "url": "https://pokeapi.co/api/v2/pokemon/10207/"
+        },
+        {
+            "name": "melmetal-gmax",
+            "url": "https://pokeapi.co/api/v2/pokemon/10208/"
+        },
+        {
+            "name": "rillaboom-gmax",
+            "url": "https://pokeapi.co/api/v2/pokemon/10209/"
+        },
+        {
+            "name": "cinderace-gmax",
+            "url": "https://pokeapi.co/api/v2/pokemon/10210/"
+        },
+        {
+            "name": "inteleon-gmax",
+            "url": "https://pokeapi.co/api/v2/pokemon/10211/"
+        },
+        {
+            "name": "corviknight-gmax",
+            "url": "https://pokeapi.co/api/v2/pokemon/10212/"
+        },
+        {
+            "name": "orbeetle-gmax",
+            "url": "https://pokeapi.co/api/v2/pokemon/10213/"
+        },
+        {
+            "name": "drednaw-gmax",
+            "url": "https://pokeapi.co/api/v2/pokemon/10214/"
+        },
+        {
+            "name": "coalossal-gmax",
+            "url": "https://pokeapi.co/api/v2/pokemon/10215/"
+        }
+    ]
+}

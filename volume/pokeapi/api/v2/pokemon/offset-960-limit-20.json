@@ -1,0 +1,87 @@
+{
+    "count": 1328,
+    "next": "https://pokeapi.co/api/v2/pokemon?offset=980&limit=20",
+    "previous": "https://pokeapi.co/api/v2/pokemon?offset=940&limit=20",
+    "results": [
+        {
+            "name": "wugtrio",
+            "url": "https://pokeapi.co/api/v2/pokemon/961/"
+        },
+        {
+            "name": "bombirdier",
+            "url": "https://pokeapi.co/api/v2/pokemon/962/"
+        },
+        {
+            "name": "finizen",
+            "url": "https://pokeapi.co/api/v2/pokemon/963/"
+        },
+        {
+            "name": "palafin-zero",
+            "url": "https://pokeapi.co/api/v2/pokemon/964/"
+        },
+        {
+            "name": "varoom",
+            "url": "https://pokeapi.co/api/v2/pokemon/965/"
+        },
+        {
+            "name": "revavroom",
+            "url": "https://pokeapi.co/api/v2/pokemon/966/"
+        },
+        {
+            "name": "cyclizar",
+            "url": "https://pokeapi.co/api/v2/pokemon/967/"
+        },
+        {
+            "name": "orthworm",
+            "url": "https://pokeapi.co/api/v2/pokemon/968/"
+        },
+        {
+            "name": "glimmet",
+            "url": "https://pokeapi.co/api/v2/pokemon/969/"
+        },
+        {
+            "name": "glimmora",
+            "url": "https://pokeapi.co/api/v2/pokemon/970/"
+        },
+        {
+            "name": "greavard",
+            "url": "https://pokeapi.co/api/v2/pokemon/971/"
+        },
+        {
+            "name": "houndstone",
+            "url": "https://pokeapi.co/api/v2/pokemon/972/"
+        },
+        {
+            "name": "flamigo",
+            "url": "https://pokeapi.co/api/v2/pokemon/973/"
+        },
+        {
+            "name": "cetoddle",
+            "url": "https://pokeapi.co/api/v2/pokemon/974/"
+        },
+        {
+            "name": "cetitan",
+            "url": "https://pokeapi.co/api/v2/pokemon/975/"
+        },
+        {
+            "name": "veluza",
+            "url": "https://pokeapi.co/api/v2/pokemon/976/"
+        },
+        {
+            "name": "dondozo",
+            "url": "https://pokeapi.co/api/v2/pokemon/977/"
+        },
+        {
+            "name": "tatsugiri-curly",
+            "url": "https://pokeapi.co/api/v2/pokemon/978/"
+        },
+        {
+            "name": "annihilape",
+            "url": "https://pokeapi.co/api/v2/pokemon/979/"
+        },
+        {
+            "name": "clodsire",
+            "url": "https://pokeapi.co/api/v2/pokemon/980/"
+        }
+    ]
+}

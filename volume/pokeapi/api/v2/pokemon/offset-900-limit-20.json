@@ -1,0 +1,87 @@
+{
+    "count": 1328,
+    "next": "https://pokeapi.co/api/v2/pokemon?offset=920&limit=20",
+    "previous": "https://pokeapi.co/api/v2/pokemon?offset=880&limit=20",
+    "results": [
+        {
+            "name": "ursaluna",
+            "url": "https://pokeapi.co/api/v2/pokemon/901/"
+        },
+        {
+            "name": "basculegion-male",
+            "url": "https://pokeapi.co/api/v2/pokemon/902/"
+        },
+        {
+            "name": "sneasler",
+            "url": "https://pokeapi.co/api/v2/pokemon/903/"
+        },
+        {
+            "name": "overqwil",
+            "url": "https://pokeapi.co/api/v2/pokemon/904/"
+        },
+        {
+            "name": "enamorus-incarnate",
+            "url": "https://pokeapi.co/api/v2/pokemon/905/"
+        },
+        {
+            "name": "sprigatito",
+            "url": "https://pokeapi.co/api/v2/pokemon/906/"
+        },
+        {
+            "name": "floragato",
+            "url": "https://pokeapi.co/api/v2/pokemon/907/"
+        },
+        {
+            "name": "meowscarada",
+            "url": "https://pokeapi.co/api/v2/pokemon/908/"
+        },
+        {
+            "name": "fuecoco",
+            "url": "https://pokeapi.co/api/v2/pokemon/909/"
+        },
+        {
+            "name": "crocalor",
+            "url": "https://pokeapi.co/api/v2/pokemon/910/"
+        },
+        {
+            "name": "skeledirge",
+            "url": "https://pokeapi.co/api/v2/pokemon/911/"
+        },
+        {
+            "name": "quaxly",
+            "url": "https://pokeapi.co/api/v2/pokemon/912/"
+        },
+        {
+            "name": "quaxwell",
+            "url": "https://pokeapi.co/api/v2/pokemon/913/"
+        },
+        {
+            "name": "quaquaval",
+            "url": "https://pokeapi.co/api/v2/pokemon/914/"
+        },
+        {
+            "name": "lechonk",
+            "url": "https://pokeapi.co/api/v2/pokemon/915/"
+        },
+        {
+            "name": "oinkologne-male",
+            "url": "https://pokeapi.co/api/v2/pokemon/916/"
+        },
+        {
+            "name": "tarountula",
+            "url": "https://pokeapi.co/api/v2/pokemon/917/"
+        },
+        {
+            "name": "spidops",
+            "url": "https://pokeapi.co/api/v2/pokemon/918/"
+        },
+        {
+            "name": "nymble",
+            "url": "https://pokeapi.co/api/v2/pokemon/919/"
+        },
+        {
+            "name": "lokix",
+            "url": "https://pokeapi.co/api/v2/pokemon/920/"
+        }
+    ]
+}
